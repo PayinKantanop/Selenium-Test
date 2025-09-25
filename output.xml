@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-09-19T15:38:20.354967" rpa="false" schemaversion="5">
+<suite id="s1" name="Chormescript" source="C:\robot-demo\chormescript.robot">
+<test id="s1-t1" name="Chain css selector" line="14">
+<kw name="Open browser to test page" type="SETUP">
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.424566" level="INFO">${BROWSER} = chrome</msg>
+<var>${BROWSER}</var>
+<arg>${BROWSER}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.423293" elapsed="0.001329"/>
+</kw>
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.425903" level="INFO">${HEADLESS} = False</msg>
+<var>${HEADLESS}</var>
+<arg>${HEADLESS}</arg>
+<arg>${False}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.424797" elapsed="0.001151"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.426454" level="INFO">&amp;{options} = { headless=False }</msg>
+<var>&amp;{options}</var>
+<arg>headless=${HEADLESS}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.426104" elapsed="0.000384"/>
+</kw>
+<kw name="Open browser">
+<msg time="2025-09-19T15:38:20.427286" level="FAIL">No keyword with name 'Open browser' found.</msg>
+<arg>${HOME_PAGE_URL}</arg>
+<arg>browser=${BROWSER}</arg>
+<arg>options=${options}</arg>
+<status status="FAIL" start="2025-09-19T15:38:20.427245" elapsed="0.000092">No keyword with name 'Open browser' found.</status>
+</kw>
+<status status="FAIL" start="2025-09-19T15:38:20.422761" elapsed="0.004731">No keyword with name 'Open browser' found.</status>
+</kw>
+<kw name="Close All Browser" type="TEARDOWN">
+<msg time="2025-09-19T15:38:20.429253" level="FAIL">No keyword with name 'Close All Browser' found.</msg>
+<status status="FAIL" start="2025-09-19T15:38:20.429195" elapsed="0.000122">No keyword with name 'Close All Browser' found.</status>
+</kw>
+<tag>Ignore_ptchrome</tag>
+<status status="FAIL" start="2025-09-19T15:38:20.421732" elapsed="0.007858">Setup failed:
+No keyword with name 'Open browser' found.
+
+Also teardown failed:
+No keyword with name 'Close All Browser' found.</status>
+</test>
+<test id="s1-t2" name="Chain xpath selector" line="17">
+<kw name="Open browser to test page" type="SETUP">
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.433201" level="INFO">${BROWSER} = chrome</msg>
+<var>${BROWSER}</var>
+<arg>${BROWSER}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.431563" elapsed="0.001748"/>
+</kw>
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.434900" level="INFO">${HEADLESS} = False</msg>
+<var>${HEADLESS}</var>
+<arg>${HEADLESS}</arg>
+<arg>${False}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.433552" elapsed="0.001390"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.435351" level="INFO">&amp;{options} = { headless=False }</msg>
+<var>&amp;{options}</var>
+<arg>headless=${HEADLESS}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.435078" elapsed="0.000306"/>
+</kw>
+<kw name="Open browser">
+<msg time="2025-09-19T15:38:20.436042" level="FAIL">No keyword with name 'Open browser' found.</msg>
+<arg>${HOME_PAGE_URL}</arg>
+<arg>browser=${BROWSER}</arg>
+<arg>options=${options}</arg>
+<status status="FAIL" start="2025-09-19T15:38:20.436012" elapsed="0.000072">No keyword with name 'Open browser' found.</status>
+</kw>
+<status status="FAIL" start="2025-09-19T15:38:20.431176" elapsed="0.005024">No keyword with name 'Open browser' found.</status>
+</kw>
+<kw name="Close All Browser" type="TEARDOWN">
+<msg time="2025-09-19T15:38:20.437221" level="FAIL">No keyword with name 'Close All Browser' found.</msg>
+<status status="FAIL" start="2025-09-19T15:38:20.437179" elapsed="0.000100">No keyword with name 'Close All Browser' found.</status>
+</kw>
+<tag>Ignore_ptchrome</tag>
+<status status="FAIL" start="2025-09-19T15:38:20.430486" elapsed="0.007054">Setup failed:
+No keyword with name 'Open browser' found.
+
+Also teardown failed:
+No keyword with name 'Close All Browser' found.</status>
+</test>
+<test id="s1-t3" name="Chain mix between xpath and css" line="20">
+<kw name="Open browser to test page" type="SETUP">
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.441934" level="INFO">${BROWSER} = chrome</msg>
+<var>${BROWSER}</var>
+<arg>${BROWSER}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.440697" elapsed="0.001283"/>
+</kw>
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.443454" level="INFO">${HEADLESS} = False</msg>
+<var>${HEADLESS}</var>
+<arg>${HEADLESS}</arg>
+<arg>${False}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.442171" elapsed="0.001434"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.444133" level="INFO">&amp;{options} = { headless=False }</msg>
+<var>&amp;{options}</var>
+<arg>headless=${HEADLESS}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.443825" elapsed="0.000345"/>
+</kw>
+<kw name="Open browser">
+<msg time="2025-09-19T15:38:20.444890" level="FAIL">No keyword with name 'Open browser' found.</msg>
+<arg>${HOME_PAGE_URL}</arg>
+<arg>browser=${BROWSER}</arg>
+<arg>options=${options}</arg>
+<status status="FAIL" start="2025-09-19T15:38:20.444854" elapsed="0.000077">No keyword with name 'Open browser' found.</status>
+</kw>
+<status status="FAIL" start="2025-09-19T15:38:20.440362" elapsed="0.004683">No keyword with name 'Open browser' found.</status>
+</kw>
+<kw name="Close All Browser" type="TEARDOWN">
+<msg time="2025-09-19T15:38:20.446115" level="FAIL">No keyword with name 'Close All Browser' found.</msg>
+<status status="FAIL" start="2025-09-19T15:38:20.446078" elapsed="0.000076">No keyword with name 'Close All Browser' found.</status>
+</kw>
+<tag>Ignore_ptchrome</tag>
+<status status="FAIL" start="2025-09-19T15:38:20.439239" elapsed="0.007120">Setup failed:
+No keyword with name 'Open browser' found.
+
+Also teardown failed:
+No keyword with name 'Close All Browser' found.</status>
+</test>
+<test id="s1-t4" name="Force input text" line="23">
+<kw name="Open browser to test page" type="SETUP">
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.455517" level="INFO">${BROWSER} = chrome</msg>
+<var>${BROWSER}</var>
+<arg>${BROWSER}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.454442" elapsed="0.001112"/>
+</kw>
+<kw name="Get Variable Value" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.456719" level="INFO">${HEADLESS} = False</msg>
+<var>${HEADLESS}</var>
+<arg>${HEADLESS}</arg>
+<arg>${False}</arg>
+<doc>Returns variable value or ``default`` if the variable does not exist.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.455682" elapsed="0.001070"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-09-19T15:38:20.457265" level="INFO">&amp;{options} = { headless=False }</msg>
+<var>&amp;{options}</var>
+<arg>headless=${HEADLESS}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-09-19T15:38:20.456886" elapsed="0.000438"/>
+</kw>
+<kw name="Open browser">
+<msg time="2025-09-19T15:38:20.458906" level="FAIL">No keyword with name 'Open browser' found.</msg>
+<arg>${HOME_PAGE_URL}</arg>
+<arg>browser=${BROWSER}</arg>
+<arg>options=${options}</arg>
+<status status="FAIL" start="2025-09-19T15:38:20.458842" elapsed="0.000136">No keyword with name 'Open browser' found.</status>
+</kw>
+<status status="FAIL" start="2025-09-19T15:38:20.454080" elapsed="0.005116">No keyword with name 'Open browser' found.</status>
+</kw>
+<kw name="Close All Browser" type="TEARDOWN">
+<msg time="2025-09-19T15:38:20.460772" level="FAIL">No keyword with name 'Close All Browser' found.</msg>
+<status status="FAIL" start="2025-09-19T15:38:20.460675" elapsed="0.000212">No keyword with name 'Close All Browser' found.</status>
+</kw>
+<tag>Ignore_ptchrome</tag>
+<status status="FAIL" start="2025-09-19T15:38:20.450716" elapsed="0.010772">Setup failed:
+No keyword with name 'Open browser' found.
+
+Also teardown failed:
+No keyword with name 'Close All Browser' found.</status>
+</test>
+<kw name="Close Puppeteer" type="TEARDOWN">
+<msg time="2025-09-19T15:38:20.468956" level="FAIL">No keyword with name 'Close Puppeteer' found.</msg>
+<status status="FAIL" start="2025-09-19T15:38:20.468879" elapsed="0.000156">No keyword with name 'Close Puppeteer' found.</status>
+</kw>
+<status status="FAIL" start="2025-09-19T15:38:20.359439" elapsed="0.109787">Suite teardown failed:
+No keyword with name 'Close Puppeteer' found.</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="4" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="4" skip="0">Ignore_ptchrome</stat>
+</tag>
+<suite>
+<stat name="Chormescript" id="s1" pass="0" fail="4" skip="0">Chormescript</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-09-19T15:38:20.420228" level="ERROR">Error in file 'C:\robot-demo\chormescript.robot' on line 3: Importing library 'PuppeteerLibrary' failed: ModuleNotFoundError: No module named 'PuppeteerLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\TE000778\AppData\Local\Programs\Python\Python313\Scripts\robot.exe
+  C:\Users\TE000778\AppData\Local\Programs\Python\Python313\python313.zip
+  C:\Users\TE000778\AppData\Local\Programs\Python\Python313\DLLs
+  C:\Users\TE000778\AppData\Local\Programs\Python\Python313\Lib
+  C:\Users\TE000778\AppData\Local\Programs\Python\Python313
+  C:\Users\TE000778\AppData\Local\Programs\Python\Python313\Lib\site-packages</msg>
+</errors>
+</robot>
